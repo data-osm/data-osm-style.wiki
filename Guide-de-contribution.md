@@ -56,5 +56,10 @@ Prendre des copies d'écran de l'interface et mémoriser certaines URLs avec aff
 ### Dernier push
 Comme le QML a été modifié, repousser les modifs sur le repo
 
+### Communication
+Tweeter la nouvelle couche, en mettant un lien centré sur France métropolitaine et comportant la couche Château
+
+Voir par exemple ce tweet https://demo.openstreetmap.fr/map?layers=couche,733,10&pos=1.9009,46.7130,6
+
 ### Documentation
 On peut documenter le style Château en créant une page [Château](https://github.com/data-osm/data-osm-style/wiki/Ch%C3%A2teaux) dans le wiki. 
