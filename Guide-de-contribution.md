@@ -27,8 +27,6 @@ Ouvrir svgrepo.com et chercher les icônes relatifs aux valeurs des tags à util
 Les télécharger localement, dans le dossier svgs
 
 ### Styles et seuils de zoom
-La styliser
-
 Créer un style ensemble de règles avec les groupes : zoom fort, zoom moyen, zoom faible
 
 Dans zoom fort, affiner avec un ensemble de catégories. Par exemple, pour le type de château, classer selon hstore_to_json['castle_type']
