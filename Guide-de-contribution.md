@@ -12,14 +12,14 @@ Lister les tags à utiliser
 
 ### Requête Admin OSM
 Aller dans admin OSM, créer la requête historic='castle'
+Télécharger la donnée sous data/castle.gpkg
 
 
 ### QGIS
-Télécharger la donnée
 
 Ouvrir le projet QGIS A-E.qgs
 
-Ajouter la donnée
+Ajouter la donnée castle.gpkg
 
 ### svgrepo
 Ouvrir svgrepo.com et chercher les icônes relatifs aux valeurs des tags à utiliser
