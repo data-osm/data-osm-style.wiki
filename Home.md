@@ -1,4 +1,2 @@
-## Styles restaurants
-* https://wiki.openstreetmap.org/wiki/FR:Tag:amenity%3Drestaurant
-* https://wiki.openstreetmap.org/wiki/Tag:leisure%3Doutdoor_seating
-* https://wiki.openstreetmap.org/wiki/Key:outdoor_seating
+
+lorem
