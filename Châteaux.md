@@ -1,25 +1,25 @@
 Pour Halloween
 
-### Requête
+## Requête
     historic='castle'
 
 https://overpass-turbo.eu/s/1cwP
 
-### Taginfo
+## Taginfo
 https://taginfo.openstreetmap.fr/keys/castle_type#values  
 https://taginfo.openstreetmap.fr/tags/historic=castle
 
-### Classif
-castle_type
+## Classif
+castle_type, ruins, historic='castle'
 
-### Icônes
+## Icônes
 https://www.svgrepo.com/vectors/castle/
 
-### OSM
+## Page OSM
 https://wiki.openstreetmap.org/wiki/Tag:historic%3Dcastle
 
-### Emplacement
-Créatif > éphéméride > Châteaux
+## Emplacement
+    Tourisme > Patrimoine > Châteaux
 
 ### Symbologie
 #### Fantômes
@@ -36,3 +36,8 @@ format('https://raw.githubusercontent.com/data-osm/data-osm-style/main/svgs/cast
 ```
 
 ### Exemples de rendus
+ruins :  
+https://demo.openstreetmap.fr/map?layers=couche,733,10&pos=2.8601,42.8817,13
+
+ruins & defensive :  
+https://demo.openstreetmap.fr/map?layers=couche,733,10&pos=2.8601,42.8817,13
