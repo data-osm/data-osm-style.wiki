@@ -33,10 +33,6 @@ when osm_id % 5 then 'ghost3.svg'
 end,
 format('https://raw.githubusercontent.com/data-osm/data-osm-style/main/svgs/castle/%1', @svg)
 )
-
-ruins
-https://demo.openstreetmap.fr/map?layers=couche,733,10&pos=2.8601,42.8817,13
-
-ruins defensive
-https://demo.openstreetmap.fr/map?layers=couche,733,10&pos=2.8601,42.8817,13
 ```
+
+### Exemples de rendus
