@@ -1,2 +1,1 @@
-
-lorem
+[Guide de contribution](https://github.com/data-osm/data-osm-style/wiki/Guide-de-contribution)
