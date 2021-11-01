@@ -16,4 +16,8 @@ leisure:outdoor_seating
 takeaway, delivery  
 
 ## Taginfo
-https://taginfo.openstreetmap.fr/tags/amenity=restaurant
+https://taginfo.openstreetmap.fr/tags/amenity=restaurant  
+https://taginfo.openstreetmap.fr/keys/cuisine#values
+
+## A propos
+Utiliser LIKE car plusieurs types de cuisine possibles
