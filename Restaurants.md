@@ -8,6 +8,7 @@ amenity=restaurant
 
 ## Tags utilisés
 cuisine, diet:[vegan/vegetarian]  
+cuisine=fine_dining  
 stars, awards  
 wheelchair  
 leisure:outdoor_seating
